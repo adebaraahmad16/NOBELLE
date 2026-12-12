@@ -61,27 +61,34 @@ export default function AdminLoginPage() {
 
   return (
     <div className="min-h-screen w-full flex flex-col lg:flex-row" style={{ background: BURGUNDY }}>
-      {/* ══════════ LEFT — Burgundy brand section ══════════ */}
+      {/* ══════════ LEFT — Content & Brand section with subtle African Fashion backdrop ══════════ */}
       <section
         className="relative lg:w-[52%] flex flex-col justify-between overflow-hidden"
         style={{
-          background: '#91364d',
+          background: '#641F2D',
           minHeight: '240px',
         }}
       >
-        {/* Subtle tonal depth — soft radial washes, no neon */}
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              'none',
-          }}
-        />
+        {/* Subtle, professional African fashion photograph with rich burgundy overlay */}
+        <div className="absolute inset-0 pointer-events-none overflow-hidden">
+          <img
+            src="/images/about_lifestyle.png"
+            alt=""
+            className="w-full h-full object-cover object-top opacity-25 mix-blend-luminosity filter contrast-105"
+          />
+          {/* Subtle burgundy-tinted overlay maintaining perfect readability */}
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'rgba(90, 25, 40, 0.80)',
+            }}
+          />
+        </div>
 
         {/* Fine fashion-inspired linework — hairline arcs & threads */}
         <svg
           className="absolute inset-0 w-full h-full pointer-events-none"
-          style={{ opacity: 0.16 }}
+          style={{ opacity: 0.12 }}
           aria-hidden="true"
         >
           <defs>
@@ -108,7 +115,7 @@ export default function AdminLoginPage() {
           className="absolute pointer-events-none hidden lg:block"
           style={{
             inset: '24px',
-            border: '1px solid rgba(232,216,200,0.14)',
+            border: '1px solid rgba(232,216,200,0.18)',
             borderRadius: '2px',
           }}
         />
